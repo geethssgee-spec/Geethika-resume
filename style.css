@@ -1,0 +1,119 @@
+body{
+    background:#0a0a0a;
+    color:white;
+    font-family:'Poppins',sans-serif;
+}
+
+/* Cards */
+.card{
+    background:#111111;
+    border:1px solid #222;
+    border-radius:20px;
+    padding:25px;
+    box-shadow:0 0 20px rgba(255,102,0,.08);
+}
+
+/* Inputs */
+.input-box{
+    width:100%;
+    padding:14px;
+    background:#1a1a1a;
+    border:1px solid #333;
+    border-radius:12px;
+    color:white;
+    outline:none;
+    transition:.3s;
+}
+
+.input-box:focus{
+    border-color:#ff6b00;
+    box-shadow:0 0 15px rgba(255,107,0,.4);
+}
+
+/* Buttons */
+.btn-orange{
+    background:#ff6b00;
+    color:white;
+    border:none;
+    padding:12px 20px;
+    border-radius:12px;
+    cursor:pointer;
+    font-weight:600;
+    transition:.3s;
+}
+
+.btn-orange:hover{
+    transform:translateY(-2px);
+    box-shadow:0 0 20px rgba(255,107,0,.5);
+}
+
+/* Dashboard cards */
+.stat-card{
+    background:#111111;
+    border:1px solid #222;
+    border-radius:20px;
+    padding:25px;
+    transition:.3s;
+}
+
+.stat-card:hover{
+    transform:translateY(-5px);
+    border-color:#ff6b00;
+}
+
+/* Table */
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+th{
+    background:#161616;
+    color:#ff6b00;
+    padding:15px;
+}
+
+td{
+    padding:15px;
+    border-bottom:1px solid #222;
+}
+
+tr:hover{
+    background:#141414;
+}
+
+/* Action buttons */
+.edit-btn{
+    background:#2563eb;
+    color:white;
+    border:none;
+    padding:8px 15px;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+.delete-btn{
+    background:#dc2626;
+    color:white;
+    border:none;
+    padding:8px 15px;
+    border-radius:8px;
+    cursor:pointer;
+    margin-left:8px;
+}
+
+/* Login box */
+.login-container{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.login-box{
+    width:420px;
+    background:#111111;
+    border:1px solid #222;
+    border-radius:25px;
+    padding:40px;
+}

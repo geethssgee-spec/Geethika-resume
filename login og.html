@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin Login</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#0a0a0a;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.login-box{
+    width:400px;
+    background:#111;
+    padding:40px;
+    border-radius:20px;
+    border:1px solid #222;
+    box-shadow:0 0 25px rgba(255,106,0,.15);
+}
+
+h1{
+    color:#fff;
+    text-align:center;
+    margin-bottom:25px;
+}
+
+input{
+    width:100%;
+    padding:14px;
+    margin-bottom:15px;
+    border:none;
+    border-radius:10px;
+    background:#1a1a1a;
+    color:white;
+    outline:none;
+}
+
+input:focus{
+    border:1px solid #ff6a00;
+}
+
+button{
+    width:100%;
+    padding:14px;
+    border:none;
+    border-radius:10px;
+    background:#ff6a00;
+    color:white;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#ff7f24;
+}
+
+#error{
+    text-align:center;
+    color:red;
+    margin-top:10px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="login-box">
+
+<h1>Admin Login</h1>
+
+<form id="loginForm">
+
+<input
+type="text"
+id="username"
+placeholder="Username"
+required>
+
+<input
+type="password"
+id="password"
+placeholder="Password"
+required>
+
+<button type="submit">
+Login
+</button>
+
+<p id="error"></p>
+
+</form>
+
+</div>
+
+<script>
+
+document.getElementById("loginForm")
+.addEventListener("submit", function(e){
+
+e.preventDefault();
+
+const username =
+document.getElementById("username").value;
+
+const password =
+document.getElementById("password").value;
+
+if(username === "geethika" &&
+   password === "geethika2007"){
+
+    window.location.href = "dashboard.html";
+
+}else{
+
+    document.getElementById("error")
+    .innerHTML = "Invalid Username or Password";
+
+}
+
+});
+
+</script>
+
+</body>
+</html>
+<style>
+body{
+    background:#0a0a0a;
+    color:white;
+    font-family:'Poppins',sans-serif;
+}
+
+/* Cards */
+.card{
+    background:#111111;
+    border:1px solid #222;
+    border-radius:20px;
+    padding:25px;
+    box-shadow:0 0 20px rgba(255,102,0,.08);
+}
+
+/* Inputs */
+.input-box{
+    width:100%;
+    padding:14px;
+    background:#1a1a1a;
+    border:1px solid #333;
+    border-radius:12px;
+    color:white;
+    outline:none;
+    transition:.3s;
+}
+
+.input-box:focus{
+    border-color:#ff6b00;
+    box-shadow:0 0 15px rgba(255,107,0,.4);
+}
+
+/* Buttons */
+.btn-orange{
+    background:#ff6b00;
+    color:white;
+    border:none;
+    padding:12px 20px;
+    border-radius:12px;
+    cursor:pointer;
+    font-weight:600;
+    transition:.3s;
+}
+
+.btn-orange:hover{
+    transform:translateY(-2px);
+    box-shadow:0 0 20px rgba(255,107,0,.5);
+}
+
+/* Dashboard cards */
+.stat-card{
+    background:#111111;
+    border:1px solid #222;
+    border-radius:20px;
+    padding:25px;
+    transition:.3s;
+}
+
+.stat-card:hover{
+    transform:translateY(-5px);
+    border-color:#ff6b00;
+}
+
+/* Table */
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+th{
+    background:#161616;
+    color:#ff6b00;
+    padding:15px;
+}
+
+td{
+    padding:15px;
+    border-bottom:1px solid #222;
+}
+
+tr:hover{
+    background:#141414;
+}
+
+/* Action buttons */
+.edit-btn{
+    background:#2563eb;
+    color:white;
+    border:none;
+    padding:8px 15px;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+.delete-btn{
+    background:#dc2626;
+    color:white;
+    border:none;
+    padding:8px 15px;
+    border-radius:8px;
+    cursor:pointer;
+    margin-left:8px;
+}
+
+/* Login box */
+.login-container{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.login-box{
+    width:420px;
+    background:#111111;
+    border:1px solid #222;
+    border-radius:25px;
+    padding:40px;
+}
